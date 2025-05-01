@@ -1,0 +1,23 @@
+[
+  {
+    "nome": "Matheus",
+    "sobrenome": "Henrique",
+    "idade": 19,
+    "altura": 1.75,
+    "ano_nascimento": 2005
+  },
+  {
+    "nome": "Maria",
+    "sobrenome": "Eduarda",
+    "idade": 19,
+    "altura": 1.52,
+    "ano_nascimento": 2005
+  },
+  {
+    "nome": "Carla",
+    "sobrenome": "Mariana",
+    "idade": 40,
+    "altura": 1.65,
+    "ano_nascimento": 1983
+  }
+]

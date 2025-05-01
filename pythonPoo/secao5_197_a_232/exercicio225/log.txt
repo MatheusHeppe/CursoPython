@@ -1,0 +1,8 @@
+Erro:  Error (LogFileMixin)
+Seccess:  Seccess (LogFileMixin)
+Erro:  Error (LogFileMixin)
+Seccess:  Seccess (LogFileMixin)
+Seccess:  S24 ultra est· ligado (Smartphone)
+Erro:  Iphone 16 est· desligado (Smartphone)
+Seccess:  S24 ultra est√° ligado (Smartphone)
+Erro:  Iphone 16 est√° desligado (Smartphone)

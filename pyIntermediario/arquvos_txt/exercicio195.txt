@@ -1,0 +1,5 @@
+[
+  "cozinhar",
+  "lavar",
+  "correr"
+]
